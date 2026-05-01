@@ -1,22 +1,32 @@
 @import "tailwindcss";
 
-@layer base {
-  :root {
-    --font-lora: "Lora", serif;
-    --font-inter: "Inter", sans-serif;
-  }
+@theme {
+  --color-primary: #1b2a4a;
+  --color-primary-light: #243d6a;
+  --color-accent: #c9a96e;
+  --color-accent-dark: #a8843e;
+  --color-warm: #f5f3ef;
+  --color-dark: #0f1c30;
 
+  --font-serif: var(--font-playfair), "Georgia", serif;
+  --font-sans: var(--font-dm-sans), "Helvetica Neue", sans-serif;
+}
+
+@layer base {
   html {
     scroll-behavior: smooth;
   }
 
   body {
-    font-family: var(--font-inter);
+    font-family: var(--font-sans);
+    background-color: #f5f3ef;
+    color: #1b2a4a;
   }
 
   h1,
   h2,
-  h3 {
-    font-family: var(--font-lora);
+  h3,
+  h4 {
+    font-family: var(--font-serif);
   }
 }

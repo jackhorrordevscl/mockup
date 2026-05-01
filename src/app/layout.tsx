@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
-import { Lora, Inter } from "next/font/google";
+import { Playfair_Display, DM_Sans } from "next/font/google";
 import "./globals.css";
 
-const lora = Lora({
+const playfair = Playfair_Display({
   subsets: ["latin"],
-  variable: "--font-lora",
+  variable: "--font-playfair",
   display: "swap",
 });
 
-const inter = Inter({
+const dmSans = DM_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-dm-sans",
   display: "swap",
 });
 
@@ -50,8 +50,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="es" className={`${lora.variable} ${inter.variable}`}>
-      <body className="font-sans antialiased bg-white text-stone-800">
+    <html lang="es" className={`${playfair.variable} ${dmSans.variable}`}>
+      <body className="antialiased">
         {children}
       </body>
     </html>
