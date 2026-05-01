@@ -17,28 +17,28 @@ export const mockData: MockData = {
       title: "Ansiedad y estrés",
       description:
         "Acompañamiento en el manejo de la ansiedad generalizada, ataques de pánico y estrés crónico.",
-      icon: "🧠",
+      icon: "",
     },
     {
       id: "depresion",
       title: "Depresión",
       description:
         "Trabajo terapéutico orientado a recuperar el bienestar emocional y la motivación vital.",
-      icon: "🌱",
+      icon: "",
     },
     {
       id: "autoestima",
       title: "Autoestima e identidad",
       description:
         "Procesos de autoconocimiento para fortalecer la confianza y la identidad personal.",
-      icon: "🪞",
+      icon: "",
     },
     {
       id: "vinculos",
       title: "Vínculos y relaciones",
       description:
         "Abordaje de dificultades en relaciones afectivas, familiares y sociales.",
-      icon: "🤝",
+      icon: "",
     },
   ],
   services: [

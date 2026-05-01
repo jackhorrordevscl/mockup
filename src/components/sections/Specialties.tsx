@@ -42,13 +42,6 @@ export default function Specialties({ specialties }: SpecialtiesProps) {
               key={specialty.id}
               className="bg-white border border-primary/8 p-8 hover:border-accent hover:shadow-lg transition-all group"
             >
-              <span
-                className="text-3xl mb-6 block"
-                role="img"
-                aria-hidden="true"
-              >
-                {specialty.icon}
-              </span>
               <h3 className="font-serif text-lg font-bold text-primary mb-3 group-hover:text-accent transition-colors">
                 {specialty.title}
               </h3>
